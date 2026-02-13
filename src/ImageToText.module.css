@@ -1,0 +1,200 @@
+.container {
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  padding: 0px 15px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 0 10px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: #00e5ff;
+  text-shadow: 0 0 15px #00e5ff80;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0px auto;
+  background: #0b0f1a;
+  border-radius: 20px;
+  padding: 30px 40px;
+  max-width: 600px;
+  box-shadow: 0 0 30px rgba(0, 229, 255, 0.15);
+  text-align: center;
+  width: 100%;
+}
+
+.imageBox {
+  margin: 20px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px #00e5ff40;
+}
+
+.imageBox img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  background: black;
+}
+
+.button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #00e5ff, #0077ff);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00e5ff;
+}
+
+.resultBox {
+  margin-top: 25px;
+  background: #000;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #00e5ff40;
+  max-height: 450px;
+  overflow-y: auto;
+  width: 100%;
+}
+
+.resultText {
+  white-space: pre-wrap;
+  font-family: "Courier New", monospace;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.tyre {
+  width: 50px;
+  height: 50px;
+  animation: spin 2s linear infinite;
+}
+
+.uploadActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+  justify-content: center;
+}
+
+.cameraBtn,
+.galleryBtn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid #00e5ff60;
+  background: linear-gradient(135deg, #0f2027, #203a43);
+  color: #00e5ff;
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.3);
+}
+
+.engineSelect {
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #00e5ff60;
+  background: #0b0f1a;
+  color: #00e5ff;
+  outline: none;
+}
+
+.engineSelect:focus {
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.2);
+}
+
+.cameraBtn:hover,
+.galleryBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.6);
+}
+
+.cameraBtn::before {
+  content: "📷 ";
+}
+
+.galleryBtn::before {
+  content: "🖼 ";
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .header {
+    padding: 14px 0 8px;
+    gap: 10px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .card {
+    padding: 20px 16px;
+  }
+
+  .uploadActions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .engineSelect {
+    width: 100%;
+  }
+
+  .cameraBtn,
+  .galleryBtn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .imageBox img {
+    max-height: 220px;
+  }
+
+  .resultBox {
+    max-height: 320px;
+  }
+
+  .resultText {
+    font-size: 14px;
+  }
+}
